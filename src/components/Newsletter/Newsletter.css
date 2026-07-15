@@ -1,0 +1,73 @@
+.newsletter {
+    margin: 80px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(rgba(8, 0, 58, 0.85), rgba(8, 0, 58, 0.85)),
+        url('../../edusity_assets/hero.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    padding: 60px 50px;
+    color: #fff;
+}
+
+.newsletter-content {
+    flex-basis: 55%;
+}
+
+.newsletter-content h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.newsletter-content p {
+    color: #c5c5ff;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.newsletter-form {
+    flex-basis: 40%;
+    display: flex;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    font-size: 14px;
+}
+
+.newsletter-form .btn {
+    white-space: nowrap;
+}
+
+.subscribe-success {
+    color: #90ee90;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .newsletter {
+        flex-direction: column;
+        gap: 30px;
+        padding: 40px 30px;
+        text-align: center;
+    }
+    .newsletter-content {
+        flex-basis: 100%;
+    }
+    .newsletter-form {
+        flex-basis: 100%;
+        flex-direction: column;
+        width: 100%;
+    }
+    .newsletter-form input {
+        width: 100%;
+    }
+}

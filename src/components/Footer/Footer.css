@@ -1,0 +1,27 @@
+.footer {
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #797979;
+    margin: 10px auto;
+    padding: 15px 10%;
+}
+
+.footer ul li {
+    display: inline-block;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.footer ul li:hover {
+    color: #212EA0;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 5%;
+    }
+}

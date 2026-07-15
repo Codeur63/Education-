@@ -1,0 +1,140 @@
+.student-life {
+    margin: 80px auto;
+    width: 90%;
+}
+
+.clubs-header h3,
+.student-life h3 {
+    font-weight: 700;
+    font-size: 16px;
+    color: #212EA0;
+    text-transform: uppercase;
+}
+
+.clubs-header h2,
+.student-life h2 {
+    font-size: 32px;
+    color: #000F38;
+    margin: 5px 0 30px;
+}
+
+.clubs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 80px;
+}
+
+.club-card {
+    background: #fff;
+    border: 1px solid #e8e8ff;
+    border-radius: 12px;
+    padding: 30px 25px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.club-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(33, 46, 160, 0.12);
+}
+
+.club-icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.club-card h4 {
+    font-size: 18px;
+    color: #000F38;
+    margin-bottom: 10px;
+}
+
+.club-card p {
+    font-size: 14px;
+    color: #676767;
+    line-height: 1.6;
+}
+
+.events-section {
+    background: linear-gradient(rgba(8, 0, 58, 0.85), rgba(8, 0, 58, 0.85)),
+        url('../../edusity_assets/hero.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    padding: 50px 40px;
+    color: #fff;
+}
+
+.events-section h3 {
+    color: #c5c5ff;
+}
+
+.events-section h2 {
+    color: #fff;
+}
+
+.events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.event-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 20px 25px;
+    transition: background 0.3s ease;
+}
+
+.event-card:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.event-date {
+    background: #212EA0;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 80px;
+}
+
+.event-date span {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.event-info h4 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.event-info p {
+    font-size: 14px;
+    color: #c5c5ff;
+}
+
+@media (max-width: 958px) {
+    .clubs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .clubs-grid {
+        grid-template-columns: 1fr;
+    }
+    .events-section {
+        padding: 30px 20px;
+    }
+    .event-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}

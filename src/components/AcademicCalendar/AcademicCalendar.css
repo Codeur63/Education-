@@ -1,0 +1,73 @@
+.academic-calendar {
+    margin: 60px auto;
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.semester-block {
+    background: #fff;
+    border: 1px solid #e8e8ff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.semester-header {
+    background: #212EA0;
+    color: #fff;
+    padding: 20px 25px;
+}
+
+.semester-header h3 {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.semester-header span {
+    font-size: 14px;
+    color: #c5c5ff;
+}
+
+.semester-events {
+    padding: 10px 0;
+}
+
+.semester-event {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 25px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.2s ease;
+}
+
+.semester-event:last-child {
+    border-bottom: none;
+}
+
+.semester-event:hover {
+    background: #f9f9ff;
+}
+
+.event-date-badge {
+    background: #EDECFE;
+    color: #212EA0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    min-width: 85px;
+    text-align: center;
+}
+
+.event-name {
+    font-size: 15px;
+    color: #000F38;
+}
+
+@media (max-width: 768px) {
+    .academic-calendar {
+        grid-template-columns: 1fr;
+    }
+}

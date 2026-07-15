@@ -1,0 +1,119 @@
+.admissions {
+    margin: 80px auto;
+    width: 90%;
+}
+
+.admissions-steps,
+.admissions-fees {
+    margin-bottom: 60px;
+}
+
+.admissions h3 {
+    font-weight: 700;
+    font-size: 16px;
+    color: #212EA0;
+    text-transform: uppercase;
+}
+
+.admissions h2 {
+    font-size: 32px;
+    color: #000F38;
+    margin: 5px 0 30px;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.step-card {
+    background: #f9f9ff;
+    border-radius: 12px;
+    padding: 30px 25px;
+    position: relative;
+    border: 1px solid #e8e8ff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(33, 46, 160, 0.12);
+}
+
+.step-number {
+    font-size: 36px;
+    font-weight: 800;
+    color: #212EA0;
+    opacity: 0.25;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+}
+
+.step-card h4 {
+    font-size: 18px;
+    color: #000F38;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    font-size: 14px;
+    color: #676767;
+    line-height: 1.6;
+}
+
+.fees-table {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e8e8ff;
+    margin-bottom: 30px;
+}
+
+.fees-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    background: #212EA0;
+    color: #fff;
+    padding: 15px 25px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.fees-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    padding: 18px 25px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 15px;
+    color: #676767;
+}
+
+.fees-row:last-child {
+    border-bottom: none;
+}
+
+.fees-row:hover {
+    background: #f9f9ff;
+}
+
+@media (max-width: 958px) {
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+    .fees-header,
+    .fees-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    .fees-header span:first-child {
+        font-size: 16px;
+    }
+}
